@@ -1,0 +1,38 @@
+
+$input-bg: rgb(221, 221, 221);
+$button-bg: #f05023;
+$button-bg-hover: #d1401d;
+$border-color: #ddd;
+
+.InputDiv {
+  margin-bottom: 1.5rem;
+  padding: 0;
+  display: flex;
+  border: 1px solid $border-color;
+  border-radius: 50px;
+  overflow: hidden;
+  align-items: stretch;
+  background-color: $input-bg;
+
+  .TaskInput {
+    flex: 1;
+    border: none;
+    outline: none;
+    background-color: $input-bg;
+    padding: 0rem 1rem;
+  }
+
+  .TaskAdd {
+    background-color: $button-bg;
+    border: none;
+    color: white;
+    border-radius: 50px;
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    transition: background 0.2s ease-in;
+    width: 100px;
+    &:hover {
+      background-color: $button-bg-hover;
+    }
+  }
+}
